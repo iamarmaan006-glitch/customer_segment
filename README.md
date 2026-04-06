@@ -141,9 +141,4 @@ In today's competitive business landscape, understanding customer behavior is cr
 - pip package manager
 - Virtual environment (recommended)
 
-### Step-by-Step Installation
 
-#### 1. Clone the Repository
-```bash
-git clone https://github.com/yourusername/customer-segmentation-kmeans.git
-cd customer-segmentation-kmeans
